@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://cdn.boxicons.com/3.0.7/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <title>ToDoList</title>
+</head>
+<body>
+
+    <!-- Conteneur principal -->
+    <div class="todo-app">
+
+        <h1><i class='bxr  bxs-task ' style='color:#2d90fb'></i>  ToDoList</h1>
+
+        <p id="welcome-message">
+            Bienvenue sur ToDoList 👋<br>
+        </p>
+
+        <!-- ajout de tâche -->
+        <div class="add-task">
+            <input 
+                type="text" 
+                id="task-input" 
+                placeholder="Entrez une nouvelle tâche..."
+            >
+            <button id="add-task-btn">Ajouter</button>
+        </div>
+
+        <!-- Compteur de tâches -->
+        <p id="task-counter">
+            Total des tâches : 0
+        </p>
+        <ul id="task-list">
+          
+        </ul>
+
+    </div>
+
+</body>
+<script src="script.js"></script>
+</html>
